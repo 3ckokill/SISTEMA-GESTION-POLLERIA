@@ -17,9 +17,27 @@ namespace PolleriaLovely.Controllers
         {
             _context = context;
         }
-
         public async Task<IActionResult> Index(DateTime? fechaInicio, DateTime? fechaFinal)
         {
+            var hoy = DateTime.Today;
+            var limite = hoy.AddYears(-10);
+
+            bool FueraDeRango(DateTime? f) => f.HasValue && (f.Value.Date < limite || f.Value.Date > hoy);
+
+            if (FueraDeRango(fechaInicio) || FueraDeRango(fechaFinal))
+            {
+                TempData["Error"] = "Las fechas deben estar entre hace 10 años y hoy.";
+                fechaInicio = null;
+                fechaFinal = null;
+            }
+            else if (fechaInicio.HasValue && fechaFinal.HasValue
+                     && fechaFinal.Value.Date < fechaInicio.Value.Date)
+            {
+                TempData["Error"] = "La fecha final debe ser igual o posterior a la fecha inicial.";
+                fechaInicio = null;
+                fechaFinal = null;
+            }
+
             var query = _context.Gastos
                 .AsNoTracking()
                 .Include(g => g.Usuario)
