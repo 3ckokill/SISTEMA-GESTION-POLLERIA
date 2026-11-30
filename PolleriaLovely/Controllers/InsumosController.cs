@@ -211,11 +211,20 @@ namespace PolleriaLovely.Controllers
                 stock >= 0m && stock <= ReglasNegocio.MaxStockInsumo)
             {
                 insumo.Stock = stock;
-                ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Valid;
+
+                if (stock >= 1m)
+                {
+                    ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Valid;
+                }
+                else
+                {
+                    ModelState.AddModelError(nameof(Insumo.Stock), "El stock debe ser como minimo 1");
+                    ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Invalid;
+                }
                 return;
             }
             insumo.Stock = 0;
-            ModelState.AddModelError(nameof(Insumo.Stock), "Ingrese un stock válido.");
+            ModelState.AddModelError(nameof(Insumo.Stock), "Ingrese un stock válido");
             ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Invalid;
         }
 
