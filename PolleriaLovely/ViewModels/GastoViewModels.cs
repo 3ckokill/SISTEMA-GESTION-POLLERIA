@@ -15,7 +15,7 @@ namespace PolleriaLovely.ViewModels
         [Range(1, 6, ErrorMessage = "Debe seleccionar una categoría válida.")]
         public CategoriaGasto Categoria { get; set; }
 
-        [Range(typeof(decimal), "0.50", "100000.00", ErrorMessage = "El monto debe ser mayor que cero.")]
+        [Range(typeof(decimal), "0.50", "10000.00", ErrorMessage = "El monto debe estar entre S/ 0.50 y S/ 10,000.00.")]
         [RegularExpression(@"^\d+([.,]\d{1,2})?$", ErrorMessage = "El monto no puede tener más de 2 decimales.")]
         public decimal Monto { get; set; }
 
