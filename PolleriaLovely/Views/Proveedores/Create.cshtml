@@ -17,7 +17,7 @@
         </div>
         <div class="mb-3">
             <label asp-for="Telefono" class="form-label">Teléfono</label>
-            <input asp-for="Telefono" class="form-control" maxlength="9" inputmode="numeric" placeholder="Ej. 987654321" />
+            <input asp-for="Telefono" class="form-control" minlength="9" maxlength="9" inputmode="numeric" pattern="9[0-9]{8}" placeholder="Ej. 987654321" />
             <span asp-validation-for="Telefono" class="text-danger"></span>
         </div>
         <div class="mb-3">
