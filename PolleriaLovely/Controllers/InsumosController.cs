@@ -238,7 +238,7 @@ namespace PolleriaLovely.Controllers
             ModelState.SetModelValue(nameof(Insumo.StockMinimo), new ValueProviderResult(texto));
             var normalizado = ValidarFormatoStock(texto);
             if (decimal.TryParse(normalizado, NumberStyles.Number, CultureInfo.InvariantCulture, out var stockMinimo) &&
-                stockMinimo >= 0m && stockMinimo <= ReglasNegocio.MaxStockInsumo &&
+                stockMinimo >= 1m && stockMinimo <= ReglasNegocio.MaxStockInsumo &&
                 decimal.Round(stockMinimo, 2) == stockMinimo)
             {
                 insumo.StockMinimo = stockMinimo;
@@ -246,7 +246,7 @@ namespace PolleriaLovely.Controllers
                 return;
             }
             insumo.StockMinimo = 0;
-            ModelState.AddModelError(nameof(Insumo.StockMinimo), "Ingrese un stock mínimo válido entre 0 y 10,000, con máximo 2 decimales.");
+            ModelState.AddModelError(nameof(Insumo.StockMinimo), "Ingrese un stock mínimo válido entre 1 y 10,000, con máximo 2 decimales.");
             ModelState[nameof(Insumo.StockMinimo)].ValidationState = ModelValidationState.Invalid;
         }
 

@@ -17,7 +17,7 @@ namespace PolleriaLovely.Models
         public string UnidadMedida { get; set; } = string.Empty;
         [Range(typeof(decimal), "1", "10000", ErrorMessage = "El stock debe estar entre 1 y 10,000.")]
         public decimal Stock { get; set; }
-        [Range(typeof(decimal), "0", "10000", ErrorMessage = "El stock mínimo debe estar entre 0 y 10,000.")]
+        [Range(typeof(decimal), "1", "10000", ErrorMessage = "El stock mínimo debe estar entre 1 y 10,000.")]
         public decimal StockMinimo { get; set; }
         [Required]
         public bool Estado { get; set; }
