@@ -9,6 +9,8 @@ namespace PolleriaLovely.ViewModels
 
         public string NombreProducto { get; set; } = string.Empty;
 
+        public bool EsRecetaFija { get; set; }
+
         public List<RecetaLineaViewModel> Lineas { get; set; } = new();
 
         public List<SelectListItem> InsumosDisponibles { get; set; } = new();

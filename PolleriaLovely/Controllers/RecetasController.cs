@@ -36,6 +36,12 @@ namespace PolleriaLovely.Controllers
             var producto = await _context.Productos.FirstOrDefaultAsync(p => p.IdProducto == modelo.IdProducto);
             if (producto == null) return NotFound();
 
+            if (ReglasNegocio.EsRecetaFija(producto.NombreProducto))
+            {
+                TempData["Error"] = "La receta de este producto es fija y no se puede modificar desde el sistema.";
+                return RedirectToAction(nameof(Editar), new { id = modelo.IdProducto });
+            }
+
             var cantidad = ParsearCantidad(modelo.Cantidad);
             var insumo = await _context.Insumos.FirstOrDefaultAsync(i => i.IdInsumo == modelo.IdInsumo && i.Estado);
             if (insumo == null)
@@ -77,6 +83,17 @@ namespace PolleriaLovely.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Eliminar(int id, int idProducto)
         {
+            var producto = await _context.Productos
+                .AsNoTracking()
+                .FirstOrDefaultAsync(p => p.IdProducto == idProducto);
+            if (producto == null) return NotFound();
+
+            if (ReglasNegocio.EsRecetaFija(producto.NombreProducto))
+            {
+                TempData["Error"] = "La receta de este producto es fija y no se puede modificar desde el sistema.";
+                return RedirectToAction(nameof(Editar), new { id = idProducto });
+            }
+
             var linea = await _context.ProductoInsumos.FirstOrDefaultAsync(pi => pi.IdProductoInsumo == id && pi.IdProducto == idProducto);
             if (linea != null)
             {
@@ -89,19 +106,22 @@ namespace PolleriaLovely.Controllers
 
         private async Task<RecetaProductoViewModel> CrearModelo(Producto producto)
         {
-            var lineas = await _context.ProductoInsumos
-                .AsNoTracking()
-                .Where(pi => pi.IdProducto == producto.IdProducto)
-                .Include(pi => pi.Insumo)
-                .OrderBy(pi => pi.Insumo.NombreInsumo)
-                .Select(pi => new RecetaLineaViewModel
-                {
-                    IdProductoInsumo = pi.IdProductoInsumo,
-                    NombreInsumo = pi.Insumo.NombreInsumo,
-                    UnidadMedida = pi.Insumo.UnidadMedida,
-                    Cantidad = pi.Cantidad
-                })
-                .ToListAsync();
+            var esRecetaFija = ReglasNegocio.EsRecetaFija(producto.NombreProducto);
+            var lineas = esRecetaFija
+                ? CrearLineasRecetaFija(producto.NombreProducto)
+                : await _context.ProductoInsumos
+                    .AsNoTracking()
+                    .Where(pi => pi.IdProducto == producto.IdProducto)
+                    .Include(pi => pi.Insumo)
+                    .OrderBy(pi => pi.Insumo.NombreInsumo)
+                    .Select(pi => new RecetaLineaViewModel
+                    {
+                        IdProductoInsumo = pi.IdProductoInsumo,
+                        NombreInsumo = pi.Insumo.NombreInsumo,
+                        UnidadMedida = pi.Insumo.UnidadMedida,
+                        Cantidad = pi.Cantidad
+                    })
+                    .ToListAsync();
 
             var insumos = await _context.Insumos
                 .AsNoTracking()
@@ -113,9 +133,57 @@ namespace PolleriaLovely.Controllers
             {
                 IdProducto = producto.IdProducto,
                 NombreProducto = producto.NombreProducto,
+                EsRecetaFija = esRecetaFija,
                 Lineas = lineas,
                 InsumosDisponibles = insumos.Select(i => new SelectListItem(i.NombreInsumo, i.IdInsumo.ToString())).ToList()
             };
+        }
+
+        private static List<RecetaLineaViewModel> CrearLineasRecetaFija(string nombreProducto)
+        {
+            var lineas = new List<RecetaLineaViewModel>();
+            var factorPollo = ReglasNegocio.FactorRecetaPollo(nombreProducto);
+
+            if (factorPollo.HasValue)
+            {
+                var factor = factorPollo.Value;
+                var porcionesPapas = factor * ReglasNegocio.PorcionesPapasPorPolloEntero;
+                lineas.Add(new RecetaLineaViewModel
+                {
+                    NombreInsumo = ReglasNegocio.InsumoPolloEntero,
+                    UnidadMedida = "Unidad",
+                    Cantidad = factor
+                });
+                AgregarLineaPapas(lineas, porcionesPapas);
+            }
+            else if (nombreProducto == ReglasNegocio.ProductoPapasFritas)
+            {
+                AgregarLineaPapas(lineas, 1m);
+            }
+
+            return lineas;
+        }
+
+        private static void AgregarLineaPapas(List<RecetaLineaViewModel> lineas, decimal porciones)
+        {
+            lineas.Add(new RecetaLineaViewModel
+            {
+                NombreInsumo = ReglasNegocio.InsumoPapaBlanca,
+                UnidadMedida = "kg",
+                Cantidad = ReglasNegocio.PapaPorPorcionKg * porciones
+            });
+            lineas.Add(new RecetaLineaViewModel
+            {
+                NombreInsumo = ReglasNegocio.InsumoAceiteVegetal,
+                UnidadMedida = "L",
+                Cantidad = ReglasNegocio.AceitePorPorcionLitros * porciones
+            });
+            lineas.Add(new RecetaLineaViewModel
+            {
+                NombreInsumo = ReglasNegocio.InsumoSal,
+                UnidadMedida = "kg",
+                Cantidad = ReglasNegocio.SalPorPorcionKg * porciones
+            });
         }
 
         private static decimal? ParsearCantidad(string? texto)

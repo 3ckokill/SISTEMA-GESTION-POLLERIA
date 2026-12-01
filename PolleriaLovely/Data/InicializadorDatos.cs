@@ -106,15 +106,38 @@ namespace PolleriaLovely.Data
             if (!await context.Insumos.AnyAsync(i => i.NombreInsumo == "Pollo Entero"))
             {
                 context.Insumos.AddRange(
-                    new Insumo { NombreInsumo = "Pollo Entero", UnidadMedida = "kg", Stock = 120.00m, StockMinimo = 25.00m, Estado = true, IdProveedor = prov1.IdProveedor },
+                    new Insumo { NombreInsumo = "Pollo Entero", UnidadMedida = "Unidad", Stock = 120.00m, StockMinimo = 25.00m, Estado = true, IdProveedor = prov1.IdProveedor },
                     new Insumo { NombreInsumo = "Papa Blanca", UnidadMedida = "kg", Stock = 180.00m, StockMinimo = 40.00m, Estado = true, IdProveedor = prov2.IdProveedor },
                     new Insumo { NombreInsumo = "Aceite Vegetal", UnidadMedida = "l", Stock = 50.00m, StockMinimo = 15.00m, Estado = true, IdProveedor = prov2.IdProveedor },
+                    new Insumo { NombreInsumo = "Sal", UnidadMedida = "kg", Stock = 10.00m, StockMinimo = 2.00m, Estado = true, IdProveedor = prov2.IdProveedor },
                     new Insumo { NombreInsumo = "Ají Especial", UnidadMedida = "kg", Stock = 20.00m, StockMinimo = 5.00m, Estado = true, IdProveedor = prov2.IdProveedor },
                     new Insumo { NombreInsumo = "Gaseosa Personal", UnidadMedida = "und", Stock = 90.00m, StockMinimo = 20.00m, Estado = true, IdProveedor = prov3.IdProveedor },
                     new Insumo { NombreInsumo = "Chicha Morada", UnidadMedida = "l", Stock = 35.00m, StockMinimo = 10.00m, Estado = true, IdProveedor = prov3.IdProveedor }
                 );
                 await context.SaveChangesAsync();
             }
+
+            // Las recetas del pollo y de las papas se controlan desde InventarioService.
+            // Se conserva el valor numérico del stock existente y solo se actualiza su unidad.
+            var polloEntero = await context.Insumos
+                .FirstAsync(i => i.NombreInsumo == ReglasNegocio.InsumoPolloEntero);
+            if (polloEntero.UnidadMedida != "Unidad")
+                polloEntero.UnidadMedida = "Unidad";
+
+            if (!await context.Insumos.AnyAsync(i => i.NombreInsumo == ReglasNegocio.InsumoSal))
+            {
+                context.Insumos.Add(new Insumo
+                {
+                    NombreInsumo = ReglasNegocio.InsumoSal,
+                    UnidadMedida = "kg",
+                    Stock = 10.00m,
+                    StockMinimo = 2.00m,
+                    Estado = true,
+                    IdProveedor = prov2.IdProveedor
+                });
+            }
+
+            await context.SaveChangesAsync();
 
             // 3. Categorías
             if (!await context.Categorias.AnyAsync(c => c.NombreCategoria == "Pollos a la Brasa"))
@@ -207,6 +230,27 @@ namespace PolleriaLovely.Data
                         IdCategoria = catBebida.IdCategoria
                     }
                 );
+                await context.SaveChangesAsync();
+            }
+
+            var nombresProductosConRecetaFija = new[]
+            {
+                ReglasNegocio.ProductoPolloEntero,
+                ReglasNegocio.ProductoMedioPollo,
+                ReglasNegocio.ProductoCuartoPollo,
+                ReglasNegocio.ProductoOctavoPollo,
+                ReglasNegocio.ProductoPapasFritas
+            };
+            var idsProductosConRecetaFija = await context.Productos
+                .Where(p => nombresProductosConRecetaFija.Contains(p.NombreProducto))
+                .Select(p => p.IdProducto)
+                .ToListAsync();
+            var recetasFijasExistentes = await context.ProductoInsumos
+                .Where(pi => idsProductosConRecetaFija.Contains(pi.IdProducto))
+                .ToListAsync();
+            if (recetasFijasExistentes.Count > 0)
+            {
+                context.ProductoInsumos.RemoveRange(recetasFijasExistentes);
                 await context.SaveChangesAsync();
             }
 
