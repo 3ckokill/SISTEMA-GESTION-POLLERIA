@@ -30,9 +30,11 @@ namespace PolleriaLovely.Models
         [Required(ErrorMessage = "El correo es obligatorio.")]
         [StringLength(150, ErrorMessage = "El correo no puede superar los 150 caracteres.")]
         [EmailAddress(ErrorMessage = "El correo no tiene un formato válido.")]
+        [RegularExpression(ReglasNegocio.PatronCorreoCom, ErrorMessage = "El correo debe tener un formato válido y terminar en .com.")]
         public string Correo { get; set; } = string.Empty;
 
         [StringLength(9, ErrorMessage = "El teléfono no puede superar los 9 caracteres.")]
+        [RegularExpression(ReglasNegocio.PatronTelefono9Digitos, ErrorMessage = "El teléfono debe contener exactamente 9 dígitos.")]
         public string Telefono { get; set; } = string.Empty;
 
         [Required]

@@ -20,7 +20,7 @@ namespace PolleriaLovely.Models
 
         public Insumo Insumo { get; set; }
 
-        [Range(typeof(decimal), "0.0001", "1000000", ErrorMessage = "La cantidad debe ser mayor que cero.")]
+        [Range(typeof(decimal), "0.0001", "999999.9999", ErrorMessage = "La cantidad debe estar entre 0.0001 y 999,999.9999.")]
         public decimal Cantidad { get; set; }
     }
 }

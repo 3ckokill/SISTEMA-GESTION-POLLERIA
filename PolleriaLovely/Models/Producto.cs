@@ -16,7 +16,7 @@ namespace PolleriaLovely.Models
         [StringLength(200, ErrorMessage = "La descripción no puede superar los 200 caracteres.")]
         [RegularExpression(ReglasNegocio.PatronDescripcionAlfanumerica, ErrorMessage = "La descripción debe tener más de 10 caracteres validos.")]
         public string? Descripcion { get; set; }
-        [Range(typeof(decimal), "1.00", "1500.00", ErrorMessage = "El precio debe ser mayor de 1 y menor de 1500")]
+        [Range(typeof(decimal), "1.00", "1500.00", ErrorMessage = "El precio debe estar entre S/ 1.00 y S/ 1,500.00.")]
         [RegularExpression(@"^\d+([.,]\d{1,2})?$", ErrorMessage = "El monto no puede tener más de 2 decimales.")]
         public decimal Precio { get; set; }
 

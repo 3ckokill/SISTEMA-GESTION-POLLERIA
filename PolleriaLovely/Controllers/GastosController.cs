@@ -1,6 +1,7 @@
 using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.ModelBinding;
 using Microsoft.EntityFrameworkCore;
 using PolleriaLovely.Data;
 using PolleriaLovely.Models;
@@ -58,6 +59,7 @@ namespace PolleriaLovely.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(GastoEdicionViewModel modelo)
         {
+            NormalizarErroresEnumerados(modelo);
             ValidarFecha(modelo.Fecha);
 
             if (ModelState.IsValid)
@@ -98,6 +100,7 @@ namespace PolleriaLovely.Controllers
             var gasto = await _context.Gastos.FirstOrDefaultAsync(g => g.IdGasto == modelo.IdGasto);
             if (gasto == null || gasto.Anulado) return NotFound();
 
+            NormalizarErroresEnumerados(modelo);
             if (modelo.Fecha.Date != gasto.Fecha.Date)
                 ValidarFecha(modelo.Fecha);
 
@@ -166,6 +169,50 @@ namespace PolleriaLovely.Controllers
                 ModelState.AddModelError(nameof(GastoEdicionViewModel.Fecha),
                     "Solo se pueden registrar gastos de hoy o del día anterior.");
             }
+        }
+
+        private void NormalizarErroresEnumerados(GastoEdicionViewModel modelo)
+        {
+            NormalizarCategoria(modelo);
+            NormalizarMetodoPago(modelo);
+        }
+
+        private void NormalizarCategoria(GastoEdicionViewModel modelo)
+        {
+            const string clave = nameof(GastoEdicionViewModel.Categoria);
+            var texto = Request.Form[clave].ToString().Trim();
+            ModelState.Remove(clave);
+            ModelState.SetModelValue(clave, new ValueProviderResult(texto));
+
+            if (int.TryParse(texto, out var valor) && Enum.IsDefined(typeof(CategoriaGasto), valor))
+            {
+                modelo.Categoria = (CategoriaGasto)valor;
+                ModelState[clave]!.ValidationState = ModelValidationState.Valid;
+                return;
+            }
+
+            modelo.Categoria = default;
+            ModelState.AddModelError(clave, "Debe seleccionar una categoría válida.");
+            ModelState[clave]!.ValidationState = ModelValidationState.Invalid;
+        }
+
+        private void NormalizarMetodoPago(GastoEdicionViewModel modelo)
+        {
+            const string clave = nameof(GastoEdicionViewModel.MetodoPago);
+            var texto = Request.Form[clave].ToString().Trim();
+            ModelState.Remove(clave);
+            ModelState.SetModelValue(clave, new ValueProviderResult(texto));
+
+            if (int.TryParse(texto, out var valor) && Enum.IsDefined(typeof(MetodoPago), valor))
+            {
+                modelo.MetodoPago = (MetodoPago)valor;
+                ModelState[clave]!.ValidationState = ModelValidationState.Valid;
+                return;
+            }
+
+            modelo.MetodoPago = MetodoPago.NoRegistrado;
+            ModelState.AddModelError(clave, "Debe seleccionar un método de pago válido.");
+            ModelState[clave]!.ValidationState = ModelValidationState.Invalid;
         }
     }
 }

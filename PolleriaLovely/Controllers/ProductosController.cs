@@ -150,14 +150,14 @@ namespace PolleriaLovely.Controllers
             ModelState.SetModelValue(nameof(Producto.Precio), new ValueProviderResult(texto));
             var normalizado = ValidarFormatoPrecio(texto);
             if (decimal.TryParse(normalizado, NumberStyles.Number, CultureInfo.InvariantCulture, out var precio) &&
-                precio >= 0.01m && precio <= 1000000m)
+                precio >= ReglasNegocio.MinPrecioProducto && precio <= ReglasNegocio.MaxPrecioProducto)
             {
                 producto.Precio = precio;
                 ModelState[nameof(Producto.Precio)].ValidationState = ModelValidationState.Valid;
                 return;
             }
             producto.Precio = 0;
-            ModelState.AddModelError(nameof(Producto.Precio), "Ingrese un precio válido mayor que cero.");
+            ModelState.AddModelError(nameof(Producto.Precio), "Ingrese un precio entre S/ 1.00 y S/ 1,500.00.");
             ModelState[nameof(Producto.Precio)].ValidationState = ModelValidationState.Invalid;
         }
 

@@ -25,12 +25,12 @@
         <div class="row">
             <div class="col-md-6 mb-3">
                 <label asp-for="Correo" class="form-label">Correo</label>
-                <input asp-for="Correo" class="form-control" placeholder="Ej. juan.perez@lovely.local" />
+                <input asp-for="Correo" class="form-control" placeholder="Ej. juan.perez@lovely.com" />
                 <span asp-validation-for="Correo" class="text-danger"></span>
             </div>
             <div class="col-md-6 mb-3">
                 <label asp-for="Telefono" class="form-label">Teléfono (opcional)</label>
-                <input asp-for="Telefono" class="form-control" maxlength="9" placeholder="Ej. 999999999" />
+                <input asp-for="Telefono" class="form-control" maxlength="9" inputmode="numeric" pattern="[0-9]{9}" placeholder="Ej. 999999999" />
                 <span asp-validation-for="Telefono" class="text-danger"></span>
             </div>
         </div>

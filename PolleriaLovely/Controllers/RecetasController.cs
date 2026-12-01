@@ -40,10 +40,12 @@ namespace PolleriaLovely.Controllers
             var insumo = await _context.Insumos.FirstOrDefaultAsync(i => i.IdInsumo == modelo.IdInsumo && i.Estado);
             if (insumo == null)
                 ModelState.AddModelError(nameof(modelo.IdInsumo), "Seleccione un insumo activo.");
-            if (cantidad == null || cantidad <= 0m)
-                ModelState.AddModelError(nameof(modelo.Cantidad), "Ingrese una cantidad mayor que cero.");
-            if (cantidad > 1000000m)
-                ModelState.AddModelError(nameof(modelo.Cantidad), "La cantidad no puede superar 1,000,000.");
+            if (cantidad == null || cantidad < ReglasNegocio.MinCantidadReceta)
+                ModelState.AddModelError(nameof(modelo.Cantidad), "Ingrese una cantidad de al menos 0.0001.");
+            else if (decimal.Round(cantidad.Value, 4) != cantidad.Value)
+                ModelState.AddModelError(nameof(modelo.Cantidad), "La cantidad no puede tener más de 4 decimales.");
+            else if (cantidad > ReglasNegocio.MaxCantidadReceta)
+                ModelState.AddModelError(nameof(modelo.Cantidad), "La cantidad no puede superar 999,999.9999.");
 
             if (ModelState.IsValid && insumo != null && cantidad.HasValue)
             {

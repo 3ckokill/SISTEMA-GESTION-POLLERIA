@@ -7,6 +7,13 @@ namespace PolleriaLovely.Models
         public const int MaxLineasPorPedido = 20;
         public const int MaxUnidadesPorPedido = 200;
         public const decimal MaxStockInsumo = 10000m;
+        public const decimal MinEntradaStock = 0.01m;
+        public const decimal MinCantidadReceta = 0.0001m;
+        public const decimal MaxCantidadReceta = 999999.9999m;
+        public const decimal MinPrecioProducto = 1.00m;
+        public const decimal MaxPrecioProducto = 1500.00m;
+        public const string PatronCorreoCom = @"^[^@\s]+@[^@\s]+\.com$";
+        public const string PatronTelefono9Digitos = @"^\d{9}$";
 
         // Nombres: solo letras (con tildes, ñ y ü); admite espacios entre palabras.
         public const string PatronSoloLetras =

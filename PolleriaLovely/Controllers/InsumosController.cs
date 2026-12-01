@@ -65,9 +65,11 @@ namespace PolleriaLovely.Controllers
             var textoCantidad = modelo.Cantidad?.Trim() ?? string.Empty;
             var normalizado = ValidarFormatoStock(textoCantidad);
             if (!decimal.TryParse(normalizado, NumberStyles.Number, CultureInfo.InvariantCulture, out var cantidad) ||
-                cantidad <= 0m || cantidad > ReglasNegocio.MaxStockInsumo)
+                cantidad < ReglasNegocio.MinEntradaStock ||
+                cantidad > ReglasNegocio.MaxStockInsumo ||
+                decimal.Round(cantidad, 2) != cantidad)
             {
-                ModelState.AddModelError(nameof(modelo.Cantidad), "Ingrese una cantidad válida mayor que cero.");
+                ModelState.AddModelError(nameof(modelo.Cantidad), "Ingrese una cantidad de al menos 0.01 y con máximo 2 decimales.");
             }
             else if (insumo.Stock + cantidad > ReglasNegocio.MaxStockInsumo)
             {
@@ -208,14 +210,15 @@ namespace PolleriaLovely.Controllers
             ModelState.SetModelValue(nameof(Insumo.Stock), new ValueProviderResult(texto));
             var normalizado = ValidarFormatoStock(texto);
             if (decimal.TryParse(normalizado, NumberStyles.Number, CultureInfo.InvariantCulture, out var stock) &&
-                stock >= 0m && stock <= ReglasNegocio.MaxStockInsumo)
+                stock >= 0m && stock <= ReglasNegocio.MaxStockInsumo &&
+                decimal.Round(stock, 2) == stock)
             {
                 insumo.Stock = stock;
                 ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Valid;
                 return;
             }
             insumo.Stock = 0;
-            ModelState.AddModelError(nameof(Insumo.Stock), "Ingrese un stock válido.");
+            ModelState.AddModelError(nameof(Insumo.Stock), "Ingrese un stock válido entre 0 y 10,000, con máximo 2 decimales.");
             ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Invalid;
         }
 
@@ -226,14 +229,15 @@ namespace PolleriaLovely.Controllers
             ModelState.SetModelValue(nameof(Insumo.StockMinimo), new ValueProviderResult(texto));
             var normalizado = ValidarFormatoStock(texto);
             if (decimal.TryParse(normalizado, NumberStyles.Number, CultureInfo.InvariantCulture, out var stockMinimo) &&
-                stockMinimo >= 0m && stockMinimo <= ReglasNegocio.MaxStockInsumo)
+                stockMinimo >= 0m && stockMinimo <= ReglasNegocio.MaxStockInsumo &&
+                decimal.Round(stockMinimo, 2) == stockMinimo)
             {
                 insumo.StockMinimo = stockMinimo;
                 ModelState[nameof(Insumo.StockMinimo)].ValidationState = ModelValidationState.Valid;
                 return;
             }
             insumo.StockMinimo = 0;
-            ModelState.AddModelError(nameof(Insumo.StockMinimo), "Ingrese un stock mínimo válido.");
+            ModelState.AddModelError(nameof(Insumo.StockMinimo), "Ingrese un stock mínimo válido entre 0 y 10,000, con máximo 2 decimales.");
             ModelState[nameof(Insumo.StockMinimo)].ValidationState = ModelValidationState.Invalid;
         }
 

@@ -17,7 +17,7 @@ namespace PolleriaLovely.ViewModels
 
     public class CajaAperturaViewModel
     {
-        [Range(typeof(decimal), "1.00", "500.00", ErrorMessage = "El monto inicial no puede ser negativo.")]
+        [Range(typeof(decimal), "1.00", "500.00", ErrorMessage = "El monto inicial debe estar entre S/ 1.00 y S/ 500.00.")]
         [RegularExpression(@"^\d+([.,]\d{1,2})?$", ErrorMessage = "El monto inicial no puede tener más de 2 decimales.")]
         public decimal MontoInicial { get; set; }
     }
