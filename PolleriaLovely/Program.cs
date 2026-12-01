@@ -12,7 +12,21 @@ var builder = WebApplication.CreateBuilder(args);
 
 QuestPDF.Settings.License = LicenseType.Community;
 
-builder.Services.AddControllersWithViews();
+builder.Services.AddControllersWithViews(options =>
+{
+    var m = options.ModelBindingMessageProvider;
+    m.SetValueIsInvalidAccessor(v => $"El valor '{v}' no es válido.");
+    m.SetAttemptedValueIsInvalidAccessor((v, campo) => $"El valor '{v}' no es válido para {campo}.");
+    m.SetValueMustBeANumberAccessor(campo => $"El campo {campo} debe ser un número.");
+    m.SetValueMustNotBeNullAccessor(v => "Este campo es obligatorio.");
+    m.SetMissingBindRequiredValueAccessor(campo => $"Debe indicar un valor para {campo}.");
+    m.SetMissingKeyOrValueAccessor(() => "Debe ingresar un valor.");
+    m.SetMissingRequestBodyRequiredValueAccessor(() => "Se requiere el contenido de la solicitud.");
+    m.SetUnknownValueIsInvalidAccessor(campo => $"El valor ingresado no es válido para {campo}.");
+    m.SetNonPropertyAttemptedValueIsInvalidAccessor(v => $"El valor '{v}' no es válido.");
+    m.SetNonPropertyUnknownValueIsInvalidAccessor(() => "El valor ingresado no es válido.");
+    m.SetNonPropertyValueMustBeANumberAccessor(() => "El campo debe ser un número.");
+});
 builder.Services.AddSignalR();
 
 builder.Services.AddDbContext<BibliotecaDbContext>(options =>

@@ -3,12 +3,128 @@
   "WorkspaceRootPath": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\usuarios\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\usuarios\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\usuarios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\usuarios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\usuario\\accesodenegado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\usuario\\accesodenegado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\reglasnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\reglasnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\productoinsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\productoinsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\insumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\insumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\estadopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\estadopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\categoriagasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\categoriagasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\caja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\caja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\insumoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -29,10 +145,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\gastoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\gastoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -57,26 +169,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\viewmodels\\cajaviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\viewmodels\\cajaviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\reglasnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\reglasnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\caja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\caja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\gasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -119,20 +211,12 @@
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\hubs\\pedidoshub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -147,18 +231,6 @@
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\cocina\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\estadopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\estadopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\caja\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\caja\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -167,24 +239,12 @@
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\cajero\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\administradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\controllers\\administradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\categoriagasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\categoriagasto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\controllers\\mesascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -197,26 +257,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\data\\bibliotecadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\data\\bibliotecadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|solutionrelative:pollerialovely\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A3EF8B2F-DDF6-C872-CE68-B4E302FEDAD0}|PolleriaLovely\\PolleriaLovely.csproj|c:\\users\\rafael\\desktop\\proyecto dise\u00F1o\\sistema-gestion-polleria\\pollerialovely\\migrations\\20260929054240_migra1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -257,7 +297,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -265,32 +305,422 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Gastos\\Index.cshtml",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Gastos\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Gastos\\Index.cshtml",
-              "RelativeToolTip": "PolleriaLovely\\Views\\Gastos\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Index.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Usuarios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Index.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Usuarios\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-30T23:20:41.414Z",
+              "WhenOpened": "2026-11-30T23:54:59.873Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
-              "Title": "20261130230231_mig-RafaLunes.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
-              "RelativeToolTip": "PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Usuarios\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Edit.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Usuarios\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:54:58.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Usuarios\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Delete.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Usuarios\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:54:57.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Create.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Usuarios\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuarios\\Create.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Usuarios\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:54:56.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "PolleriaLovely\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T23:02:31.628Z"
+              "WhenOpened": "2026-11-30T23:54:43.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "PolleriaLovely\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:54:42.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Usuario.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:45:04.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccesoDenegado.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuario\\AccesoDenegado.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Usuario\\AccesoDenegado.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuario\\AccesoDenegado.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Usuario\\AccesoDenegado.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:54:28.414Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:49:51.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReglasNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ReglasNegocio.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\ReglasNegocio.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ReglasNegocio.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\ReglasNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T01:50:52.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Rol.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Rol.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:44:53.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Venta.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Venta.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:45:39.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuario\\Login.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Usuario\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuario\\Login.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Usuario\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T16:24:50.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Proveedor.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Proveedor.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T05:02:31.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Program.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Program.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Program.cs",
+              "RelativeToolTip": "PolleriaLovely\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T02:25:59.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T18:09:15.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductoInsumo.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ProductoInsumo.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\ProductoInsumo.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ProductoInsumo.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\ProductoInsumo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:43:53.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Pedido.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Pedido.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:43:42.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Mesa.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Mesa.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Mesa.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Mesa.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Mesa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:43:44.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Insumo.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Insumo.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Insumo.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Insumo.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Insumo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T05:10:37.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Gasto.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Gasto.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Gasto.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Gasto.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Gasto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:42:58.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EstadoPedido.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\EstadoPedido.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\EstadoPedido.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\EstadoPedido.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\EstadoPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:42:56.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:42:52.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Producto.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Producto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T02:52:31.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\DetalleVenta.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:42:46.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MetodoPago.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\MetodoPago.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\MetodoPago.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\MetodoPago.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\MetodoPago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:43:48.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DetallePedido.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetallePedido.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\DetallePedido.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetallePedido.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\DetallePedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:42:32.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Cocina.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Cocina.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Cocina.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Cocina.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Cocina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T19:57:32.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CategoriaGasto.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\CategoriaGasto.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\CategoriaGasto.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\CategoriaGasto.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\CategoriaGasto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:42:04.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Categoria.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T21:40:44.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Caja.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Caja.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Caja.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Caja.cs",
+              "RelativeToolTip": "PolleriaLovely\\Models\\Caja.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:41:14.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "InsumosController.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\InsumosController.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\InsumosController.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\InsumosController.cs",
+              "RelativeToolTip": "PolleriaLovely\\Controllers\\InsumosController.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAAAOMAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:04:32.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
               "Title": "InicializadorDatos.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Data\\InicializadorDatos.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Data\\InicializadorDatos.cs",
@@ -302,46 +732,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "InsumosController.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\InsumosController.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\InsumosController.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\InsumosController.cs",
-              "RelativeToolTip": "PolleriaLovely\\Controllers\\InsumosController.cs",
-              "ViewState": "AgIAAMsAAAAAAAAAAAAAAOMAAABcAAAAAAAAAA==",
+              "DocumentIndex": 70,
+              "Title": "20261130230231_mig-RafaLunes.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
+              "RelativeToolTip": "PolleriaLovely\\Migrations\\20261130230231_mig-RafaLunes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T16:04:32.979Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T23:02:31.628Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Insumo.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Insumo.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Insumo.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Insumo.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Insumo.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBEAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-16T05:10:37.209Z",
-              "EditorCaption": ""
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Gastos\\Index.cshtml",
+              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Gastos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Gastos\\Index.cshtml",
+              "RelativeToolTip": "PolleriaLovely\\Views\\Gastos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:20:41.414Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Proveedor.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Proveedor.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Proveedor.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Proveedor.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Proveedor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-16T05:02:31.01Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 35,
               "Title": "GastosController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\GastosController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\GastosController.cs",
@@ -353,7 +768,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 33,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Gastos\\Create.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Gastos\\Create.cshtml",
@@ -365,7 +780,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 34,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Gastos\\Edit.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Gastos\\Edit.cshtml",
@@ -377,7 +792,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 39,
               "Title": "ReportesController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\ReportesController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\ReportesController.cs",
@@ -389,7 +804,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 38,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Reportes\\Index.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Reportes\\Index.cshtml",
@@ -401,19 +816,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Program.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Program.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Program.cs",
-              "RelativeToolTip": "PolleriaLovely\\Program.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFkAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T02:25:59.654Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 71,
               "Title": "20261130230607_mig-RafaLunes1.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261130230607_mig-RafaLunes1.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20261130230607_mig-RafaLunes1.cs",
@@ -425,7 +828,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 36,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\appsettings.json",
               "RelativeDocumentMoniker": "PolleriaLovely\\appsettings.json",
@@ -437,19 +840,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Producto.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Producto.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Producto.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Producto.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Producto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-16T02:52:31.689Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 41,
               "Title": "CajaViewModels.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\ViewModels\\CajaViewModels.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\ViewModels\\CajaViewModels.cs",
@@ -461,7 +852,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 40,
               "Title": "GastoViewModels.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\ViewModels\\GastoViewModels.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\ViewModels\\GastoViewModels.cs",
@@ -473,7 +864,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 47,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Pedidos\\Index.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Pedidos\\Index.cshtml",
@@ -485,7 +876,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 46,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Ventas\\Index.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Ventas\\Index.cshtml",
@@ -497,7 +888,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 44,
               "Title": "Details.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Ventas\\Details.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Ventas\\Details.cshtml",
@@ -509,7 +900,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 43,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Shared\\_Layout.cshtml",
@@ -521,7 +912,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 42,
               "Title": "VentasController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\VentasController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\VentasController.cs",
@@ -533,19 +924,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Venta.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Venta.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Venta.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Venta.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Venta.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:45:39.153Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 49,
               "Title": "AGENTS.md",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\AGENTS.md",
               "RelativeDocumentMoniker": "PolleriaLovely\\AGENTS.md",
@@ -557,7 +936,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 48,
               "Title": "Precuenta.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Pedidos\\Precuenta.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Pedidos\\Precuenta.cshtml",
@@ -569,43 +948,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Gasto.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Gasto.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Gasto.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Gasto.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Gasto.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBcAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:42:58.748Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Caja.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Caja.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Caja.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Caja.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Caja.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:41:14.462Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ReglasNegocio.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ReglasNegocio.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\ReglasNegocio.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ReglasNegocio.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\ReglasNegocio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T01:50:52.912Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 51,
               "Title": "PedidosController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\PedidosController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\PedidosController.cs",
@@ -617,7 +960,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 69,
               "Title": "20261127023341_compradorVenta.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261127023341_compradorVenta.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20261127023341_compradorVenta.cs",
@@ -629,7 +972,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 50,
               "Title": "VentaRegistroViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\ViewModels\\VentaRegistroViewModel.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\ViewModels\\VentaRegistroViewModel.cs",
@@ -641,7 +984,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 45,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Ventas\\Create.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Ventas\\Create.cshtml",
@@ -653,7 +996,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 52,
               "Title": "ProductosController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\ProductosController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\ProductosController.cs",
@@ -665,19 +1008,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Categoria.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Categoria.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Categoria.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Categoria.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Categoria.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAA8wBoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-15T21:40:44.616Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 53,
               "Title": "CategoriasController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\CategoriasController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\CategoriasController.cs",
@@ -689,19 +1020,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Usuario.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Usuario.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Usuario.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Usuario.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAQwDMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:45:04.659Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 54,
               "Title": "PedidosHub.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Hubs\\PedidosHub.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Hubs\\PedidosHub.cs",
@@ -713,19 +1032,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "Cocina.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Cocina.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Cocina.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Cocina.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Cocina.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T19:57:32.561Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 68,
               "Title": "20261127014245_Pruebasub.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261127014245_Pruebasub.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20261127014245_Pruebasub.cs",
@@ -737,19 +1044,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "EstadoPedido.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\EstadoPedido.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\EstadoPedido.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\EstadoPedido.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\EstadoPedido.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:42:56.855Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 55,
               "Title": "site.css",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "PolleriaLovely\\wwwroot\\css\\site.css",
@@ -761,7 +1056,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 56,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Cocina\\Index.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Cocina\\Index.cshtml",
@@ -773,19 +1068,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "DetallePedido.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetallePedido.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\DetallePedido.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetallePedido.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\DetallePedido.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:42:32.071Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 57,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Caja\\Index.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Caja\\Index.cshtml",
@@ -797,7 +1080,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 58,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Cajero\\Index.cshtml",
               "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Cajero\\Index.cshtml",
@@ -809,7 +1092,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 59,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\HomeController.cs",
@@ -821,19 +1104,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuario\\Login.cshtml",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Usuario\\Login.cshtml",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Usuario\\Login.cshtml",
-              "RelativeToolTip": "PolleriaLovely\\Views\\Usuario\\Login.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-22T16:24:50.24Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 67,
               "Title": "20261122165023_MigJOSUE.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261122165023_MigJOSUE.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20261122165023_MigJOSUE.cs",
@@ -845,19 +1116,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "_ValidationScriptsPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeToolTip": "PolleriaLovely\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-22T18:09:15.922Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 61,
               "Title": "MesasController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\MesasController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\MesasController.cs",
@@ -869,7 +1128,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 62,
               "Title": "CajaController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\CajaController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\CajaController.cs",
@@ -881,7 +1140,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 60,
               "Title": "AdministradorController.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Controllers\\AdministradorController.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Controllers\\AdministradorController.cs",
@@ -893,19 +1152,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "CategoriaGasto.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\CategoriaGasto.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\CategoriaGasto.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\CategoriaGasto.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\CategoriaGasto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:42:04.619Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 66,
               "Title": "20261122155645_MIGRafa1.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20261122155645_MIGRafa1.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20261122155645_MIGRafa1.cs",
@@ -917,55 +1164,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "MetodoPago.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\MetodoPago.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\MetodoPago.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\MetodoPago.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\MetodoPago.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:43:48.37Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
-              "Title": "Mesa.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Mesa.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Mesa.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Mesa.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Mesa.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:43:44.42Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ErrorViewModel.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\ErrorViewModel.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\ErrorViewModel.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\ErrorViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:42:52.622Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "DetalleVenta.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetalleVenta.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\DetalleVenta.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\DetalleVenta.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\DetalleVenta.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:42:46.486Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 63,
               "Title": "BibliotecaDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Data\\BibliotecaDbContext.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Data\\BibliotecaDbContext.cs",
@@ -977,19 +1176,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "Rol.cs",
-              "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Rol.cs",
-              "RelativeDocumentMoniker": "PolleriaLovely\\Models\\Rol.cs",
-              "ToolTip": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Models\\Rol.cs",
-              "RelativeToolTip": "PolleriaLovely\\Models\\Rol.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T15:44:53.001Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 65,
               "Title": "20260929050707_migra1.cs",
               "DocumentMoniker": "C:\\Users\\3ckok\\Documents\\SOL_PolleriaLovely\\PolleriaLovely\\Migrations\\20260929050707_migra1.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\3ckok\\Documents\\SOL_PolleriaLovely\\PolleriaLovely\\Migrations\\20260929050707_migra1.cs",
@@ -1000,7 +1187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 64,
               "Title": "20260929054240_migra1.cs",
               "DocumentMoniker": "C:\\Users\\Rafael\\Desktop\\PROYECTO DISE\u00D1O\\SISTEMA-GESTION-POLLERIA\\PolleriaLovely\\Migrations\\20260929054240_migra1.cs",
               "RelativeDocumentMoniker": "PolleriaLovely\\Migrations\\20260929054240_migra1.cs",

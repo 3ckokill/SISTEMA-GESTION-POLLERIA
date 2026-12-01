@@ -90,10 +90,9 @@ namespace PolleriaLovely.Controllers
             bool cambiarContrasena = !string.IsNullOrWhiteSpace(textoContrasena);
 
             ModelState.Remove(nameof(Usuario.Contrasena));
-            if (cambiarContrasena && textoContrasena.Length < 6)
+            if (cambiarContrasena && ErrorContrasena(textoContrasena) is string errorContrasena)
             {
-                ModelState.AddModelError(nameof(Usuario.Contrasena),
-                    "La contraseña debe tener al menos 6 caracteres.");
+                ModelState.AddModelError(nameof(Usuario.Contrasena), errorContrasena);
             }
 
             if (esPropio && usuario.IdRol != existente.IdRol)
@@ -251,6 +250,21 @@ namespace PolleriaLovely.Controllers
             return RedirectToAction(nameof(Index));
         }
 
+        // Reglas de la contraseña en texto plano (antes de aplicar el hash).
+        // Devuelve el mensaje de error, o null si la contraseña es válida.
+        private static string? ErrorContrasena(string contrasena)
+        {
+            if (contrasena.Length < 6)
+                return "La contraseña debe tener al menos 6 caracteres.";
+            if (contrasena.Length > 100)
+                return "La contraseña no puede superar los 100 caracteres.";
+            if (contrasena.Any(char.IsWhiteSpace))
+                return "La contraseña no puede contener espacios.";
+            if (!contrasena.Any(char.IsLetter) || !contrasena.Any(char.IsDigit))
+                return "La contraseña debe incluir al menos una letra y un número.";
+            return null;
+        }
+
         private void ValidarContrasena(Usuario usuario)
         {
             ModelState.Remove(nameof(Usuario.Contrasena));
@@ -259,10 +273,9 @@ namespace PolleriaLovely.Controllers
                 ModelState.AddModelError(nameof(Usuario.Contrasena),
                     "La contraseña es obligatoria.");
             }
-            else if (usuario.Contrasena.Length < 6)
+            else if (ErrorContrasena(usuario.Contrasena) is string error)
             {
-                ModelState.AddModelError(nameof(Usuario.Contrasena),
-                    "La contraseña debe tener al menos 6 caracteres.");
+                ModelState.AddModelError(nameof(Usuario.Contrasena), error);
             }
         }
 

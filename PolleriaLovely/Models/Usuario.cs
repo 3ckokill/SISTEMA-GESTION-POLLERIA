@@ -10,7 +10,8 @@ namespace PolleriaLovely.Models
         public int IdUsuario { get; set; }
 
         [Required(ErrorMessage = "El nombre de usuario es obligatorio.")]
-        [StringLength(50, ErrorMessage = "El nombre de usuario no puede superar los 50 caracteres.")]
+        [StringLength(25, MinimumLength = 4, ErrorMessage = "El nombre de usuario debe tener entre 4 y 50 caracteres.")]
+        [RegularExpression(@"^[A-Za-z0-9._]+$", ErrorMessage = "El nombre de usuario solo puede contener letras, números, punto y guion bajo, sin espacios.")]
         public string NombreUsuario { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "La contraseña es obligatoria.")]
@@ -30,9 +31,11 @@ namespace PolleriaLovely.Models
         [Required(ErrorMessage = "El correo es obligatorio.")]
         [StringLength(150, ErrorMessage = "El correo no puede superar los 150 caracteres.")]
         [EmailAddress(ErrorMessage = "El correo no tiene un formato válido.")]
+        [RegularExpression(@"^[^@\s]+@[^@\s]+\.[^@\s]+$", ErrorMessage = "El correo no tiene un formato válido.")]
         public string Correo { get; set; } = string.Empty;
 
-        [StringLength(9, ErrorMessage = "El teléfono no puede superar los 9 caracteres.")]
+        [StringLength(9, ErrorMessage = "El teléfono no puede superar los 9 dígitos.")]
+        [RegularExpression(@"^9\d{8}$", ErrorMessage = "El teléfono debe tener 9 dígitos y empezar con 9.")]
         public string Telefono { get; set; } = string.Empty;
 
         [Required]
