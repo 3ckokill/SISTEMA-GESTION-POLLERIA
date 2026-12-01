@@ -19,20 +19,33 @@
     <form asp-action="Agregar" method="post">
         <div asp-validation-summary="All" class="text-danger mb-3"></div>
         <input type="hidden" name="idPedido" value="@Model.IdPedido" />
-        @{ var productos = ViewBag.Productos as IEnumerable<PolleriaLovely.Models.Producto>; }
+        @{ var categorias = ViewBag.Categorias as IEnumerable<PolleriaLovely.Models.Categoria>;
+           var productos = ViewBag.Productos as IEnumerable<PolleriaLovely.Models.Producto>; }
         <div class="table-responsive mb-2">
             <table class="table align-middle mb-0">
-                <thead><tr><th style="width:75%">Producto nuevo</th><th style="width:15%">Cantidad</th><th style="width:10%"></th></tr></thead>
+                <thead><tr><th style="width:28%">Categoría</th><th style="width:47%">Producto nuevo</th><th style="width:15%">Cantidad</th><th style="width:10%"></th></tr></thead>
                 <tbody id="lineas">
                 <tr class="linea">
                     <td>
-                        <select name="Detalles[0].IdProducto" class="form-select select-producto">
+                        <select class="form-select select-categoria" aria-label="Categoría del producto">
+                            <option value="0">Seleccione una categoría</option>
+                            @if (categorias != null)
+                            {
+                                foreach (var c in categorias)
+                                {
+                                    <option value="@c.IdCategoria">@c.NombreCategoria</option>
+                                }
+                            }
+                        </select>
+                    </td>
+                    <td>
+                        <select name="Detalles[0].IdProducto" class="form-select select-producto" disabled>
                             <option value="0">Seleccione un producto</option>
                             @if (productos != null)
                             {
                                 foreach (var p in productos)
                                 {
-                                    <option value="@p.IdProducto">@p.NombreProducto</option>
+                                    <option value="@p.IdProducto" data-categoria="@p.IdCategoria">@p.NombreProducto</option>
                                 }
                             }
                         </select>
@@ -52,12 +65,28 @@
     <partial name="_ValidationScriptsPartial" />
     <script>
         (function () {
+            function actualizarProductos(fila) {
+                var categoria = fila.find('.select-categoria').val();
+                var productos = fila.find('.select-producto');
+                productos.find('option').each(function () {
+                    var mostrar = !this.value || !categoria || $(this).attr('data-categoria') === categoria;
+                    $(this).prop('hidden', !mostrar).prop('disabled', !mostrar);
+                });
+                if (categoria && productos.find('option:selected').attr('data-categoria') !== categoria) {
+                    productos.val('0');
+                }
+                productos.prop('disabled', !categoria);
+            }
             function renumerar() {
                 $('#lineas tr.linea').each(function (i) {
                     $(this).find('.select-producto').attr('name', 'Detalles[' + i + '].IdProducto');
                     $(this).find('.cant').attr('name', 'Detalles[' + i + '].Cantidad');
                 });
             }
+            actualizarProductos($('#lineas tr.linea').first());
+            $(document).on('change', '.select-categoria', function () {
+                actualizarProductos($(this).closest('tr'));
+            });
             $(document).on('click', '.quitar', function () {
                 if ($('#lineas tr.linea').length <= 1) return;
                 $(this).closest('tr').remove();
@@ -65,13 +94,23 @@
             });
             $('#agregar').on('click', function () {
                 var fila = $('#lineas tr.linea').first().clone();
+                fila.find('.select-categoria').val('0');
                 fila.find('.select-producto').val('0');
                 fila.find('.cant').val(1);
                 $('#lineas').append(fila);
                 renumerar();
+                actualizarProductos(fila);
             });
             $('form').on('submit', function () {
                 var pendiente = false;
+                var categoriaPendiente = false;
+                $('#lineas tr.linea .select-categoria').each(function () {
+                    if (!$(this).val() || $(this).val() === '0') categoriaPendiente = true;
+                });
+                if (categoriaPendiente) {
+                    alert('Debe seleccionar una categoría en todas las líneas.');
+                    return false;
+                }
                 $('#lineas tr.linea .select-producto').each(function () {
                     if (!$(this).val() || $(this).val() === '0') pendiente = true;
                 });

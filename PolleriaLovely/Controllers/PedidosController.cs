@@ -573,6 +573,12 @@ namespace PolleriaLovely.Controllers
 
         private async Task CargarProductos()
         {
+            ViewBag.Categorias = await _context.Categorias
+                .AsNoTracking()
+                .Where(c => c.Estado)
+                .OrderBy(c => c.NombreCategoria)
+                .ToListAsync();
+
             ViewBag.Productos = await _context.Productos
                 .AsNoTracking()
                 .Where(p => p.Estado)
