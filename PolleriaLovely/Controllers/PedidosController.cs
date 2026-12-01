@@ -361,6 +361,7 @@ namespace PolleriaLovely.Controllers
         public async Task<IActionResult> Cobrar(int idPedido, MetodoPago metodoPago, string? nombreComprador)
         {
             var pedido = await _context.Pedidos
+                .Include(p => p.Mesa)
                 .Include(p => p.DetallePedidos)
                 .FirstOrDefaultAsync(p => p.IdPedido == idPedido);
 
@@ -511,6 +512,26 @@ namespace PolleriaLovely.Controllers
             }
 
             await NotificarCambioAsync($"El Pedido #{pedido.IdPedido} fue cobrado.");
+
+            var boletaData = new
+            {
+                IdVenta = venta.IdVenta,
+                Fecha = venta.Fecha.ToString("dd/MM/yyyy HH:mm"),
+                Cajero = User.Identity?.Name ?? "Cajero",
+                Cliente = venta.NombreComprador,
+                Origen = pedido.Mesa != null ? $"Mesa {pedido.Mesa.Numero} (Pedido #{pedido.IdPedido})" : $"Pedido #{pedido.IdPedido}",
+                MetodoPago = venta.MetodoPago == MetodoPago.YapePlin ? "Yape/Plin" : venta.MetodoPago.ToString(),
+                Total = venta.Total,
+                Detalles = venta.DetalleVentas.Select(d => new
+                {
+                    Producto = productos[d.IdProducto].NombreProducto,
+                    Cantidad = d.Cantidad,
+                    PrecioUnitario = d.PrecioUnitario,
+                    Subtotal = d.Subtotal
+                }).ToList()
+            };
+
+            TempData["BoletaJson"] = System.Text.Json.JsonSerializer.Serialize(boletaData);
             TempData["Mensaje"] = $"Pedido #{pedido.IdPedido} cobrado. Venta #{venta.IdVenta} registrada: {venta.DetalleVentas.Count} producto(s), total S/ {venta.Total:N2}.";
             return RedirectToAction(nameof(Index));
         }

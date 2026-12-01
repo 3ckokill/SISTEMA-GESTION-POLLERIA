@@ -130,17 +130,29 @@
                 .build();
             let actualizando = false;
 
-            conexion.on('PedidoActualizado', function (evento) {
+            function programarRecarga() {
                 if (actualizando) return;
+                const modalBoleta = document.getElementById('modalBoleta');
+                // Si el modal de la boleta está abierto, esperamos a que el cajero lo cierre
+                if (modalBoleta && modalBoleta.classList.contains('show')) {
+                    modalBoleta.addEventListener('hidden.bs.modal', function () {
+                        actualizando = true;
+                        location.reload();
+                    }, { once: true });
+                    return;
+                }
                 actualizando = true;
+                setTimeout(function () { location.reload(); }, 900);
+            }
 
+            conexion.on('PedidoActualizado', function (evento) {
                 const aviso = document.createElement('div');
                 aviso.className = 'alert alert-info shadow position-fixed top-0 end-0 m-3';
                 aviso.style.zIndex = '1080';
                 aviso.textContent = evento?.mensaje || 'Se actualizó un pedido.';
                 document.body.appendChild(aviso);
 
-                setTimeout(function () { location.reload(); }, 900);
+                programarRecarga();
             });
 
             conexion.start().catch(function (error) {

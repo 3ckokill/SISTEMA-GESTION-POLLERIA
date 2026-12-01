@@ -6,6 +6,7 @@ using PolleriaLovely.Models;
 using PolleriaLovely.Services;
 using PolleriaLovely.ViewModels;
 using System.Security.Claims;
+using System.Text.Json;
 
 namespace PolleriaLovely.Controllers
 {
@@ -158,6 +159,25 @@ namespace PolleriaLovely.Controllers
                         await _context.SaveChangesAsync();
                         await transaccion.CommitAsync();
 
+                        var boletaData = new
+                        {
+                            IdVenta = venta.IdVenta,
+                            Fecha = venta.Fecha.ToString("dd/MM/yyyy HH:mm"),
+                            Cajero = User.Identity?.Name ?? "Cajero",
+                            Cliente = venta.NombreComprador,
+                            Origen = "Venta directa en caja",
+                            MetodoPago = venta.MetodoPago == MetodoPago.YapePlin ? "Yape/Plin" : venta.MetodoPago.ToString(),
+                            Total = venta.Total,
+                            Detalles = venta.DetalleVentas.Select(d => new
+                            {
+                                Producto = productos[d.IdProducto].NombreProducto,
+                                Cantidad = d.Cantidad,
+                                PrecioUnitario = d.PrecioUnitario,
+                                Subtotal = d.Subtotal
+                            }).ToList()
+                        };
+
+                        TempData["BoletaJson"] = System.Text.Json.JsonSerializer.Serialize(boletaData);
                         TempData["Mensaje"] = $"Venta #{venta.IdVenta} registrada correctamente: {venta.DetalleVentas.Count} producto(s), total S/ {venta.Total:N2}.";
                         return RedirectToAction(nameof(Create));
                     }
