@@ -13,7 +13,7 @@ namespace PolleriaLovely.Models
         public const decimal MinPrecioProducto = 1.00m;
         public const decimal MaxPrecioProducto = 1500.00m;
         public const string PatronCorreoCom = @"^[^@\s]+@[^@\s]+\.com$";
-        public const string PatronTelefono9Digitos = @"^\d{9}$";
+        public const string PatronTelefono9Digitos = @"^9\d{8}$";
 
         public const string ProductoPolloEntero = "Pollo a la Brasa Entero";
         public const string ProductoMedioPollo = "Medio Pollo a la Brasa";
@@ -37,16 +37,25 @@ namespace PolleriaLovely.Models
         public const string PatronSoloLetras =
             @"^ *[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?: +[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)* *$";
 
-        // Descripciones: más de 10 caracteres sin contar los espacios al inicio ni al final.
+        // Descripciones: al menos una palabra de dos o más letras.
         public const string PatronDescripcion = @"^\s*\S[\s\S]{9,}\S\s*$";
+
+        public const string PatronDescripcionConLetras =
+            @"^(?=.*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})[\s\S]+$";
 
         // Letras (con tildes, ñ, ü), números y espacios. Sin caracteres especiales.
         public const string PatronAlfanumerico =
-            @"^ *[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9/]+(?: +[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9/]+)* *$";
+            @"^(?=.*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9/ ]+$";
 
-        // Descripciones: más de 10 caracteres sin contar ningún espacio
+        // Descripciones: contenido alfanumérico con al menos una palabra.
         public const string PatronDescripcionAlfanumerica =
-            @"^(?=(?: *[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]){11})[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 ]+$";
+            @"^(?=.*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 ]+$";
+
+        public const string PatronTextoConPalabra =
+            @"^(?=.*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})[\s\S]+$";
+
+        public const string PatronDireccionConPalabra =
+            @"^(?=.*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 .,#/\-]+$";
 
         public static decimal? FactorRecetaPollo(string nombreProducto) => nombreProducto switch
         {

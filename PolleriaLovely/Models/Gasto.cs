@@ -11,6 +11,7 @@ namespace PolleriaLovely.Models
 
         [Required(ErrorMessage = "La descripción es obligatoria.")]
         [StringLength(200, ErrorMessage = "La descripción no puede superar los 200 caracteres.")]
+        [RegularExpression(ReglasNegocio.PatronDescripcionConLetras, ErrorMessage = "La descripción debe contener al menos una palabra.")]
         public string Descripcion { get; set; } = string.Empty;
 
         [Required]
@@ -26,6 +27,7 @@ namespace PolleriaLovely.Models
         public MetodoPago MetodoPago { get; set; } = MetodoPago.NoRegistrado;
 
         [StringLength(500, ErrorMessage = "Las observaciones no pueden superar los 500 caracteres.")]
+        [RegularExpression(ReglasNegocio.PatronTextoConPalabra, ErrorMessage = "Las observaciones deben contener al menos una palabra.")]
         public string? Observaciones { get; set; }
 
         public bool Anulado { get; set; }
