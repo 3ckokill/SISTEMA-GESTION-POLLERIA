@@ -20,6 +20,11 @@ namespace PolleriaLovely.Controllers
         {
             _context = context;
         }
+        private static bool FechaFueraDeRango(DateTime fecha)
+        {
+            var hoy = DateTime.Today;
+            return fecha.Date > hoy || fecha.Date < hoy.AddYears(-10);
+        }
 
         // GET: Reportes — consulta por rango de fechas (solo Administrador)
         public async Task<IActionResult> Index(DateTime? fechaInicio, DateTime? fechaFinal)
@@ -50,7 +55,17 @@ namespace PolleriaLovely.Controllers
                 ModelState.AddModelError(nameof(modelo.FechaFinal),
                     "La fecha final debe ser igual o posterior a la fecha inicial.");
             }
+            if (fechaInicio != null && FechaFueraDeRango(fechaInicio.Value))
+            {
+                ModelState.AddModelError(nameof(modelo.FechaInicio),
+                    "La fecha inicial debe estar entre hace 10 años y hoy.");
+            }
 
+            if (fechaFinal != null && FechaFueraDeRango(fechaFinal.Value))
+            {
+                ModelState.AddModelError(nameof(modelo.FechaFinal),
+                    "La fecha final debe estar entre hace 10 años y hoy.");
+            }
             if (ModelState.IsValid)
             {
                 modelo.FechaInicio = fechaInicio!.Value.Date;
@@ -65,7 +80,10 @@ namespace PolleriaLovely.Controllers
         [HttpGet]
         public async Task<IActionResult> ExportarCsv(DateTime? fechaInicio, DateTime? fechaFinal)
         {
-            if (fechaInicio == null || fechaFinal == null || fechaFinal.Value.Date < fechaInicio.Value.Date)
+            if (fechaInicio == null || fechaFinal == null
+                || fechaFinal.Value.Date < fechaInicio.Value.Date
+                || FechaFueraDeRango(fechaInicio.Value)
+                || FechaFueraDeRango(fechaFinal.Value))
                 return RedirectToAction(nameof(Index), new { fechaInicio, fechaFinal });
 
             var modelo = new ReporteViewModel
@@ -120,7 +138,10 @@ namespace PolleriaLovely.Controllers
         [HttpGet]
         public async Task<IActionResult> DescargarPdf(DateTime? fechaInicio, DateTime? fechaFinal)
         {
-            if (fechaInicio == null || fechaFinal == null || fechaFinal.Value.Date < fechaInicio.Value.Date)
+            if (fechaInicio == null || fechaFinal == null
+                || fechaFinal.Value.Date < fechaInicio.Value.Date
+                || FechaFueraDeRango(fechaInicio.Value)
+                || FechaFueraDeRango(fechaFinal.Value))
                 return RedirectToAction(nameof(Index), new { fechaInicio, fechaFinal });
 
             var modelo = new ReporteViewModel

@@ -7,7 +7,7 @@ namespace PolleriaLovely.Models
         public const int MaxLineasPorPedido = 20;
         public const int MaxUnidadesPorPedido = 200;
         public const decimal MaxStockInsumo = 10000m;
-        public const decimal MinEntradaStock = 0.01m;
+        public const decimal MinEntradaStock = 1.00m;
         public const decimal MinCantidadReceta = 0.0001m;
         public const decimal MaxCantidadReceta = 999999.9999m;
         public const decimal MinPrecioProducto = 1.00m;

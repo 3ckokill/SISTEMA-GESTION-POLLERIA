@@ -7,7 +7,7 @@
         <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
         <div class="mb-3">
             <label asp-for="NombreUsuario" class="form-label">Nombre de usuario</label>
-            <input asp-for="NombreUsuario" class="form-control" placeholder="Ej. juan.perez" />
+            <input asp-for="NombreUsuario" class="form-control" maxlength="25" placeholder="Ej. juan.perez" />
             <span asp-validation-for="NombreUsuario" class="text-danger"></span>
         </div>
         <div class="row">
@@ -25,7 +25,7 @@
         <div class="row">
             <div class="col-md-6 mb-3">
                 <label asp-for="Correo" class="form-label">Correo</label>
-                <input asp-for="Correo" class="form-control" placeholder="Ej. juan.perez@lovely.com" />
+                <input asp-for="Correo" class="form-control" maxlength="50" placeholder="Ej. juan.perez@lovely.com" />
                 <span asp-validation-for="Correo" class="text-danger"></span>
             </div>
             <div class="col-md-6 mb-3">
@@ -36,7 +36,7 @@
         </div>
         <div class="mb-3">
             <label asp-for="Contrasena" class="form-label">Contraseña</label>
-            <input asp-for="Contrasena" type="password" class="form-control" autocomplete="new-password" placeholder="Mínimo 6 caracteres" />
+            <input asp-for="Contrasena" type="password" class="form-control" maxlength="100" autocomplete="new-password" placeholder="Mínimo 6 caracteres" />
             <span asp-validation-for="Contrasena" class="text-danger"></span>
         </div>
         <div class="mb-3">

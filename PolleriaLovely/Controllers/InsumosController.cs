@@ -69,7 +69,7 @@ namespace PolleriaLovely.Controllers
                 cantidad > ReglasNegocio.MaxStockInsumo ||
                 decimal.Round(cantidad, 2) != cantidad)
             {
-                ModelState.AddModelError(nameof(modelo.Cantidad), "Ingrese una cantidad de al menos 0.01 y con máximo 2 decimales.");
+                ModelState.AddModelError(nameof(modelo.Cantidad), "Ingrese una cantidad de al menos 1.00 y con máximo 2 decimales.");
             }
             else if (insumo.Stock + cantidad > ReglasNegocio.MaxStockInsumo)
             {
@@ -214,11 +214,20 @@ namespace PolleriaLovely.Controllers
                 decimal.Round(stock, 2) == stock)
             {
                 insumo.Stock = stock;
-                ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Valid;
+
+                if (stock >= 1m)
+                {
+                    ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Valid;
+                }
+                else
+                {
+                    ModelState.AddModelError(nameof(Insumo.Stock), "El stock debe ser como mínimo 1.");
+                    ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Invalid;
+                }
                 return;
             }
             insumo.Stock = 0;
-            ModelState.AddModelError(nameof(Insumo.Stock), "Ingrese un stock válido entre 0 y 10,000, con máximo 2 decimales.");
+            ModelState.AddModelError(nameof(Insumo.Stock), "Ingrese un stock válido entre 1 y 10,000, con máximo 2 decimales.");
             ModelState[nameof(Insumo.Stock)].ValidationState = ModelValidationState.Invalid;
         }
 
