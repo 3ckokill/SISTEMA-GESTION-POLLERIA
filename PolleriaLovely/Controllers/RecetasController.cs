@@ -36,6 +36,12 @@ namespace PolleriaLovely.Controllers
             var producto = await _context.Productos.FirstOrDefaultAsync(p => p.IdProducto == modelo.IdProducto);
             if (producto == null) return NotFound();
 
+            if (!producto.RequiereReceta)
+            {
+                TempData["Error"] = "Este producto está marcado como listo para vender y no requiere receta.";
+                return RedirectToAction(nameof(Editar), new { id = modelo.IdProducto });
+            }
+
             if (ReglasNegocio.EsRecetaFija(producto.NombreProducto))
             {
                 TempData["Error"] = "La receta de este producto es fija y no se puede modificar desde el sistema.";
@@ -88,6 +94,12 @@ namespace PolleriaLovely.Controllers
                 .FirstOrDefaultAsync(p => p.IdProducto == idProducto);
             if (producto == null) return NotFound();
 
+            if (!producto.RequiereReceta)
+            {
+                TempData["Error"] = "Este producto está marcado como listo para vender y no requiere receta.";
+                return RedirectToAction(nameof(Editar), new { id = idProducto });
+            }
+
             if (ReglasNegocio.EsRecetaFija(producto.NombreProducto))
             {
                 TempData["Error"] = "La receta de este producto es fija y no se puede modificar desde el sistema.";
@@ -106,7 +118,7 @@ namespace PolleriaLovely.Controllers
 
         private async Task<RecetaProductoViewModel> CrearModelo(Producto producto)
         {
-            var esRecetaFija = ReglasNegocio.EsRecetaFija(producto.NombreProducto);
+            var esRecetaFija = producto.RequiereReceta && ReglasNegocio.EsRecetaFija(producto.NombreProducto);
             var lineas = esRecetaFija
                 ? CrearLineasRecetaFija(producto.NombreProducto)
                 : await _context.ProductoInsumos
@@ -133,6 +145,7 @@ namespace PolleriaLovely.Controllers
             {
                 IdProducto = producto.IdProducto,
                 NombreProducto = producto.NombreProducto,
+                RequiereReceta = producto.RequiereReceta,
                 EsRecetaFija = esRecetaFija,
                 Lineas = lineas,
                 InsumosDisponibles = insumos.Select(i => new SelectListItem(i.NombreInsumo, i.IdInsumo.ToString())).ToList()

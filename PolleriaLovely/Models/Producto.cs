@@ -21,6 +21,7 @@ namespace PolleriaLovely.Models
         public decimal Precio { get; set; }
 
         public bool Estado { get; set; }
+        public bool RequiereReceta { get; set; }
         [Required(ErrorMessage = "Debe seleccionar una categoría.")]
         [Range(1, int.MaxValue, ErrorMessage = "Debe seleccionar una categoría válida.")]
         public int IdCategoria { get; set; }

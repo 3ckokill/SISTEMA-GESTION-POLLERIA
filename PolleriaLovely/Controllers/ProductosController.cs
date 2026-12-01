@@ -36,12 +36,12 @@ namespace PolleriaLovely.Controllers
         public async Task<IActionResult> Create()
         {
             ViewBag.IdCategoria = new SelectList(await _context.Categorias.AsNoTracking().OrderBy(c => c.NombreCategoria).ToListAsync(), "IdCategoria", "NombreCategoria");
-            return View(new Producto { Estado = true });
+            return View(new Producto { Estado = true, RequiereReceta = false });
         }
 
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("NombreProducto,Descripcion,Precio,Estado,IdCategoria")] Producto producto)
+        public async Task<IActionResult> Create([Bind("NombreProducto,Descripcion,Precio,Estado,RequiereReceta,IdCategoria")] Producto producto)
         {
             NormalizarErrorPrecio(producto);
             NormalizarErrorCategoria(producto);
@@ -72,7 +72,7 @@ namespace PolleriaLovely.Controllers
 
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(int id, [Bind("IdProducto,NombreProducto,Descripcion,Precio,Estado,IdCategoria")] Producto producto)
+        public async Task<IActionResult> Edit(int id, [Bind("IdProducto,NombreProducto,Descripcion,Precio,Estado,RequiereReceta,IdCategoria")] Producto producto)
         {
             if (id != producto.IdProducto) return NotFound();
             NormalizarErrorPrecio(producto);

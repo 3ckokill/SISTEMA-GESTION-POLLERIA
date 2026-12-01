@@ -302,6 +302,9 @@ namespace PolleriaLovely.Migrations
                     b.Property<decimal>("Precio")
                         .HasColumnType("decimal(10, 2)");
 
+                    b.Property<bool>("RequiereReceta")
+                        .HasColumnType("bit");
+
                     b.HasKey("IdProducto");
 
                     b.HasIndex("IdCategoria");
@@ -398,8 +401,8 @@ namespace PolleriaLovely.Migrations
 
                     b.Property<string>("NombreUsuario")
                         .IsRequired()
-                        .HasMaxLength(50)
-                        .HasColumnType("nvarchar(50)");
+                        .HasMaxLength(25)
+                        .HasColumnType("nvarchar(25)");
 
                     b.Property<string>("Telefono")
                         .IsRequired()

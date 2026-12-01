@@ -37,6 +37,11 @@
             <input asp-for="Estado" class="form-check-input" />
             <label asp-for="Estado" class="form-check-label">Producto activo</label>
         </div>
+        <div class="form-check form-switch mb-4">
+            <input asp-for="RequiereReceta" class="form-check-input" />
+            <label asp-for="RequiereReceta" class="form-check-label">Este producto requiere receta</label>
+            <div class="form-text">Desactívalo para productos listos para vender, como bebidas o helados.</div>
+        </div>
         <a asp-action="Index" class="btn btn-light">Cancelar</a>
 
         <button type="submit" class="btn btn-primary">Guardar cambios</button>

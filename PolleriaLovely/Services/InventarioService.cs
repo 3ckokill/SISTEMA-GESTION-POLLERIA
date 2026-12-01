@@ -52,6 +52,9 @@ namespace PolleriaLovely.Services
                 if (!productos.TryGetValue(idProducto, out var producto))
                     continue;
 
+                if (!producto.RequiereReceta)
+                    continue;
+
                 var factorPollo = ReglasNegocio.FactorRecetaPollo(producto.NombreProducto);
                 if (factorPollo.HasValue)
                 {
@@ -90,7 +93,9 @@ namespace PolleriaLovely.Services
             }
 
             var idsProductosConRecetaEditable = cantidadesPorProducto.Keys
-                .Where(id => productos.TryGetValue(id, out var producto) && !ReglasNegocio.EsRecetaFija(producto.NombreProducto))
+                .Where(id => productos.TryGetValue(id, out var producto) &&
+                             producto.RequiereReceta &&
+                             !ReglasNegocio.EsRecetaFija(producto.NombreProducto))
                 .ToList();
 
             var recetas = await _context.ProductoInsumos

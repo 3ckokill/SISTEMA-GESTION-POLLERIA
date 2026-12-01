@@ -179,6 +179,7 @@ namespace PolleriaLovely.Data
                         Descripcion = "Pollo entero crocante con papas fritas y cremas",
                         Precio = 55.00m,
                         Estado = true,
+                        RequiereReceta = true,
                         IdCategoria = catPollo.IdCategoria
                     },
                     new Producto
@@ -187,6 +188,7 @@ namespace PolleriaLovely.Data
                         Descripcion = "Medio pollo dorado con papas fritas y ensalada",
                         Precio = 32.00m,
                         Estado = true,
+                        RequiereReceta = true,
                         IdCategoria = catPollo.IdCategoria
                     },
                     new Producto
@@ -195,6 +197,7 @@ namespace PolleriaLovely.Data
                         Descripcion = "Cuarto de pollo a la brasa con papas y salsas",
                         Precio = 18.00m,
                         Estado = true,
+                        RequiereReceta = true,
                         IdCategoria = catPollo.IdCategoria
                     },
                     new Producto
@@ -203,6 +206,7 @@ namespace PolleriaLovely.Data
                         Descripcion = "Octavo de pollo a la brasa con papas y salsas",
                         Precio = 10.00m,
                         Estado = true,
+                        RequiereReceta = true,
                         IdCategoria = catPollo.IdCategoria
                     },
                     new Producto
@@ -211,6 +215,7 @@ namespace PolleriaLovely.Data
                         Descripcion = "Porción generosa de papas fritas recién salidas",
                         Precio = 5.00m,
                         Estado = true,
+                        RequiereReceta = true,
                         IdCategoria = catGuarn.IdCategoria
                     },
                     new Producto
@@ -219,6 +224,7 @@ namespace PolleriaLovely.Data
                         Descripcion = "Refrescante jarra de chicha morada natural",
                         Precio = 10.00m,
                         Estado = true,
+                        RequiereReceta = false,
                         IdCategoria = catBebida.IdCategoria
                     },
                     new Producto
@@ -227,11 +233,28 @@ namespace PolleriaLovely.Data
                         Descripcion = "Bebida gaseosa personal helada para acompañar",
                         Precio = 2.50m,
                         Estado = true,
+                        RequiereReceta = false,
                         IdCategoria = catBebida.IdCategoria
                     }
                 );
                 await context.SaveChangesAsync();
             }
+
+            var nombresConRecetaFija = new[]
+            {
+                ReglasNegocio.ProductoPolloEntero,
+                ReglasNegocio.ProductoMedioPollo,
+                ReglasNegocio.ProductoCuartoPollo,
+                ReglasNegocio.ProductoOctavoPollo,
+                ReglasNegocio.ProductoPapasFritas
+            };
+            var productosConRecetaFija = await context.Productos
+                .Where(p => nombresConRecetaFija.Contains(p.NombreProducto))
+                .ToListAsync();
+            foreach (var producto in productosConRecetaFija)
+                producto.RequiereReceta = true;
+            if (productosConRecetaFija.Count > 0)
+                await context.SaveChangesAsync();
 
             var nombresProductosConRecetaFija = new[]
             {
